@@ -1,8 +1,8 @@
 {
- "fingerprint": "6fb827859a943e31704d7fd24834fd0cf098751ff0f642ecb1e51f7be5b64ea4",
- "canonVersion": 52,
- "built": "2026-12-16T08:53:20Z",
- "builtHuman": "16 Dec 2026 09:53 (Rome)",
- "councils": 90,
- "rulings": 270
+ "fingerprint": "dc1d2ed00d06c9846fad4650543b91cfe323fd679064aea0fe3b04a0749e8013",
+ "canonVersion": 54,
+ "built": "2026-12-20T10:17:36Z",
+ "builtHuman": "20 Dec 2026 11:17 (Rome)",
+ "councils": 94,
+ "rulings": 282
 }

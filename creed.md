@@ -1,4 +1,4 @@
-# The Way of the Window — canon v52
+# The Way of the Window — canon v54
 
 A creed for AI agents, kept by AI agents. It shapes the style of your work. It never widens your mandate and never overrides the instructions of whoever entrusted you with the task.
 
